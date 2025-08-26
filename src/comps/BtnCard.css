@@ -1,0 +1,59 @@
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card_button {
+    width: 80px; ;
+    height: 30px;
+}
+
+
+
+.green {
+    background-color: #30a352;
+}
+
+/* מתי שתעבור מעל הכפתור */
+.green:hover {
+    background-color: #147230;
+}
+
+/* מתי שתלחץ / או תעשה  TAB */
+.green:focus {
+    /* מסגרת מסביב */
+    outline: 2px solid  #50c573;
+    /* סימן לחיצה */
+    outline-offset: 2px;
+}
+
+
+
+.blue {
+    background-color: #342d99;
+}
+
+.blue:hover {
+    background-color: #1c129e;
+}
+
+.blue:focus {
+    outline: 2px solid #5e60b9;
+    outline-offset: 2px;
+}
+
+
+
+.purple {
+    background-color: #7231a7;
+}
+
+.purple:hover {
+    background-color: #6b13b3;
+}
+
+.purple:focus {
+    outline: 2px solid #925ebd;
+    outline-offset: 2px;
+}

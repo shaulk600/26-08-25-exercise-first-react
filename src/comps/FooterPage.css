@@ -1,0 +1,11 @@
+.a {
+    height: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.b {
+    color: rgb(109, 109, 107);
+}
